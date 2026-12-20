@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="红汤火锅与川味配菜的饮食文化插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1b1210"/>
+      <stop offset="0.55" stop-color="#2b1512"/>
+      <stop offset="1" stop-color="#4b1c15"/>
+    </linearGradient>
+    <radialGradient id="table" cx="0.5" cy="0.6" r="0.7">
+      <stop offset="0" stop-color="#6b3a29" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1b1210" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b342c"/>
+      <stop offset="0.5" stop-color="#1f1a16"/>
+      <stop offset="1" stop-color="#12100e"/>
+    </linearGradient>
+    <linearGradient id="broth" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6603a"/>
+      <stop offset="0.5" stop-color="#b32f1e"/>
+      <stop offset="1" stop-color="#7d1c13"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d79c"/>
+      <stop offset="1" stop-color="#8c6f38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="600" cy="500" rx="520" ry="300" fill="url(#table)"/>
+
+  <!-- 蒸汽 -->
+  <g fill="none" stroke="#f0d79c" stroke-opacity="0.18" stroke-width="6" stroke-linecap="round">
+    <path d="M470 330c-30-50 30-70 0-120s30-70 0-110"/>
+    <path d="M600 300c-34-56 34-78 0-134s34-78 0-118"/>
+    <path d="M730 330c-30-50 30-70 0-120s30-70 0-110"/>
+  </g>
+
+  <!-- 锅 -->
+  <ellipse cx="600" cy="520" rx="300" ry="190" fill="#0d0a08" opacity="0.6"/>
+  <ellipse cx="600" cy="500" rx="290" ry="180" fill="url(#pot)" stroke="#c2a05e" stroke-opacity="0.5" stroke-width="3"/>
+  <ellipse cx="600" cy="486" rx="246" ry="146" fill="url(#broth)"/>
+  <path d="M600 340v292" stroke="#c2a05e" stroke-opacity="0.55" stroke-width="4"/>
+  <!-- 锅里食材 -->
+  <g fill="#e6c98a" opacity="0.75">
+    <circle cx="500" cy="440" r="12"/><circle cx="548" cy="512" r="10"/><circle cx="470" cy="520" r="9"/>
+    <circle cx="690" cy="450" r="11"/><circle cx="720" cy="520" r="10"/><circle cx="660" cy="560" r="9"/>
+  </g>
+  <g fill="#7fb3a0" opacity="0.6">
+    <ellipse cx="520" cy="470" rx="20" ry="12" transform="rotate(-20 520 470)"/>
+    <ellipse cx="700" cy="496" rx="22" ry="12" transform="rotate(16 700 496)"/>
+  </g>
+  <g fill="#f2e6c8" opacity="0.5">
+    <circle cx="600" cy="420" r="8"/><circle cx="580" cy="560" r="7"/><circle cx="630" cy="540" r="6"/>
+  </g>
+  <!-- 锅耳 -->
+  <path d="M296 470c-44-10-52 40-14 54M904 470c44-10 52 40 14 54" fill="none" stroke="#c2a05e" stroke-opacity="0.55" stroke-width="8" stroke-linecap="round"/>
+
+  <!-- 配菜盘 -->
+  <g>
+    <ellipse cx="250" cy="600" rx="110" ry="56" fill="#1d1a16" stroke="#c2a05e" stroke-opacity="0.28"/>
+    <ellipse cx="250" cy="596" rx="88" ry="42" fill="#2a2419"/>
+    <g fill="#7fb3a0">
+      <ellipse cx="214" cy="592" rx="24" ry="12" transform="rotate(-18 214 592)"/>
+      <ellipse cx="256" cy="580" rx="24" ry="12" transform="rotate(10 256 580)"/>
+      <ellipse cx="284" cy="602" rx="22" ry="11" transform="rotate(-8 284 602)"/>
+    </g>
+  </g>
+  <g>
+    <ellipse cx="950" cy="600" rx="110" ry="56" fill="#1d1a16" stroke="#c2a05e" stroke-opacity="0.28"/>
+    <ellipse cx="950" cy="596" rx="88" ry="42" fill="#3a1a15"/>
+    <g fill="#e0a45c" opacity="0.85">
+      <rect x="916" y="574" width="30" height="14" rx="3" transform="rotate(-10 931 581)"/>
+      <rect x="948" y="590" width="30" height="14" rx="3" transform="rotate(8 963 597)"/>
+      <rect x="912" y="602" width="28" height="13" rx="3" transform="rotate(14 926 608)"/>
+    </g>
+  </g>
+
+  <!-- 筷子与碗 -->
+  <g stroke="#c2a05e" stroke-width="7" stroke-linecap="round" stroke-opacity="0.7">
+    <path d="M760 700l160-90M796 716l160-90"/>
+  </g>
+  <g>
+    <path d="M330 700h110l-14 54H344z" fill="#f2e6c8" opacity="0.14" stroke="#c2a05e" stroke-opacity="0.4"/>
+  </g>
+
+  <!-- 金色桌纹 -->
+  <g fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.35">
+    <path d="M60 720c60-24 120-24 180 0"/>
+    <path d="M960 730c60-24 120-24 180 0"/>
+  </g>
+
+  <text x="70" y="110" fill="#f0d79c" fill-opacity="0.7" font-family="Songti SC, serif" font-size="38" letter-spacing="14">一锅红汤</text>
+  <text x="70" y="148" fill="#e8d4ae" fill-opacity="0.35" font-family="Georgia, serif" font-size="18" letter-spacing="8">SICHUAN HOTPOT · TASTE</text>
+  <text x="1130" y="758" fill="#c2a05e" fill-opacity="0.4" font-family="Songti SC, serif" font-size="22" letter-spacing="6" text-anchor="end">原创插画 · 示意</text>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">蜀锦蜀绣织物意象</title><desc id="desc">朱红与鎏金交织的传统织锦纹样，中央呈现盛放的花鸟纹饰。</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#381a18"/><stop offset=".48" stop-color="#79251f"/><stop offset="1" stop-color="#251713"/></linearGradient>
+    <linearGradient id="silk" x2="1" y2="1"><stop stop-color="#f1d899"/><stop offset=".5" stop-color="#b87b35"/><stop offset="1" stop-color="#f4dda4"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#d89c50" stop-opacity=".42"/><stop offset="1" stop-color="#d89c50" stop-opacity="0"/></radialGradient>
+    <pattern id="weave" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M0 0h14v14H0zM14 14h14v14H14z" fill="#f0d49a" opacity=".1"/><path d="M14 0h14v14H14zM0 14h14v14H0z" fill="#050302" opacity=".12"/></pattern>
+    <pattern id="brocade" width="180" height="180" patternUnits="userSpaceOnUse"><path d="M90 10c17 25 17 42 0 60-17-18-17-35 0-60Zm0 100c17 18 17 35 0 60-17-25-17-42 0-60ZM10 90c25-17 42-17 60 0-18 17-35 17-60 0Zm100 0c18-17 35-17 60 0-25 17-42 17-60 0Z" fill="none" stroke="#e1bf76" stroke-width="2" opacity=".6"/><circle cx="90" cy="90" r="18" fill="none" stroke="#f1d899" stroke-width="2" opacity=".55"/></pattern>
+  </defs>
+  <path fill="url(#bg)" d="M0 0h1920v1080H0z"/><ellipse cx="1210" cy="520" rx="760" ry="580" fill="url(#glow)"/>
+  <path fill="url(#weave)" d="M0 0h1920v1080H0z"/><path fill="url(#brocade)" d="M0 0h1920v1080H0z" opacity=".85"/>
+  <path d="M125 0v1080M155 0v1080M1765 0v1080M1795 0v1080" stroke="url(#silk)" stroke-width="3" opacity=".55"/>
+  <g transform="translate(1190 535)" fill="none" stroke="url(#silk)" stroke-linecap="round" stroke-linejoin="round">
+    <circle r="310" stroke-width="3" opacity=".72"/><circle r="278" stroke-width="1.5" stroke-dasharray="4 14" opacity=".8"/>
+    <path d="M0-220c-88 82-107 159-56 231 35 49 90 83 56 160-34-77 21-111 56-160 51-72 32-149-56-231Z" stroke-width="5"/>
+    <path d="M-9-112c-70-72-148-69-204-17 47 7 78 34 95 78 27-43 62-62 109-61Zm18 42c70-72 148-69 204-17-47 7-78 34-95 78-27-43-62-62-109-61Z" stroke-width="4"/>
+    <path d="M-182 112c50-32 99-26 146 16m218-16c-50-32-99-26-146 16M-138 184c38-19 78-13 119 18m157-18c-38-19-78-13-119 18" stroke-width="4"/>
+    <path d="M-235-2c-46-27-83-19-108 24 42-4 69 11 83 46 20-23 28-46 25-70Zm470 0c46-27 83-19 108 24-42-4-69 11-83 46-20-23-28-46-25-70Z" stroke-width="3"/>
+    <circle cy="-18" r="16" fill="#e5c27b" stroke="none"/><circle cx="-86" cy="-1" r="8" fill="#e5c27b" stroke="none"/><circle cx="86" cy="-1" r="8" fill="#e5c27b" stroke="none"/>
+  </g>
+  <g fill="url(#silk)" opacity=".85"><circle cx="980" cy="170" r="5"/><circle cx="1450" cy="240" r="4"/><circle cx="1465" cy="830" r="6"/><circle cx="975" cy="880" r="4"/><circle cx="1580" cy="500" r="3"/></g>
+</svg>

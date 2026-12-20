@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="川剧脸谱原创插画示意">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150f0c"/>
+      <stop offset="0.55" stop-color="#241413"/>
+      <stop offset="1" stop-color="#0e0b09"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.42" r="0.62">
+      <stop offset="0" stop-color="#a8341f" stop-opacity="0.62"/>
+      <stop offset="0.55" stop-color="#6e1f13" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#6e1f13" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="face" x1="0.2" y1="0" x2="0.8" y2="1">
+      <stop offset="0" stop-color="#f4e6cb"/>
+      <stop offset="0.62" stop-color="#e2cda8"/>
+      <stop offset="1" stop-color="#c9ae83"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e6c98a"/>
+      <stop offset="0.5" stop-color="#c2a05e"/>
+      <stop offset="1" stop-color="#8f7038"/>
+    </linearGradient>
+    <linearGradient id="red" x1="0" y1="1" x2="0" y2="0">
+      <stop offset="0" stop-color="#7d2013"/>
+      <stop offset="1" stop-color="#c9502f"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <rect width="900" height="600" fill="url(#glow)"/>
+
+  <g stroke="#c2a05e" stroke-opacity="0.16" fill="none">
+    <circle cx="450" cy="320" r="250"/>
+    <circle cx="450" cy="320" r="196"/>
+    <path d="M120 96h60M150 66v60M740 500h60M770 470v60"/>
+    <path d="M60 470c40-24 80-24 120 0s80 24 120 0"/>
+    <path d="M600 96c40-24 80-24 120 0s80 24 120 0"/>
+  </g>
+
+  <g opacity="0.9">
+    <path d="M450 96c96 0 172 82 186 176 8 54-4 108-34 150-32 46-84 74-152 78-68-4-120-32-152-78-30-42-42-96-34-150C278 178 354 96 450 96Z" fill="url(#face)"/>
+    <path d="M450 96c96 0 172 82 186 176 8 54-4 108-34 150-32 46-84 74-152 78-68-4-120-32-152-78-30-42-42-96-34-150C278 178 354 96 450 96Z" fill="none" stroke="#8f7038" stroke-opacity="0.5" stroke-width="2"/>
+
+    <path d="M450 118c26 26 30 52 22 86-6 28-4 52 8 78-22-8-44-8-60 0 12-26 14-50 8-78-8-34-4-60 22-86Z" fill="url(#red)"/>
+    <circle cx="450" cy="196" r="17" fill="url(#gold)"/>
+    <circle cx="450" cy="196" r="7" fill="#7d2013"/>
+
+    <g fill="#171310">
+      <path d="M310 300c26-26 62-34 92-24 14 5 20 15 16 25-4 10-18 12-34 12-22 0-46 6-62 16-10 6-20 0-12-29Z"/>
+      <path d="M590 300c-26-26-62-34-92-24-14 5-20 15-16 25 4 10 18 12 34 12 22 0 46 6 62 16 10 6 20 0 12-29Z"/>
+    </g>
+    <g fill="#f4e6cb">
+      <path d="M332 300c24-14 54-12 74 2-18 10-44 14-74-2Z"/>
+      <path d="M568 300c-24-14-54-12-74 2 18 10 44 14 74-2Z"/>
+    </g>
+    <g fill="#c9502f">
+      <circle cx="372" cy="306" r="9"/>
+      <circle cx="528" cy="306" r="9"/>
+    </g>
+
+    <path d="M330 330c-20 30-22 64-6 90 12 20 32 30 54 32-10-28-6-56 8-80-22-2-42-18-56-42Z" fill="url(#red)"/>
+    <path d="M570 330c20 30 22 64 6 90-12 20-32 30-54 32 10-28 6-56-8-80 22-2 42-18 56-42Z" fill="url(#red)"/>
+    <g fill="none" stroke="#e6c98a" stroke-opacity="0.55" stroke-width="2.4" stroke-linecap="round">
+      <path d="M340 352c-8 26-6 50 6 68"/>
+      <path d="M560 352c8 26 6 50-6 68"/>
+      <path d="M352 372c-4 18-2 34 6 46"/>
+      <path d="M548 372c4 18 2 34-6 46"/>
+    </g>
+
+    <path d="M450 314c5 0 8 10 8 22v34c0 10 4 16 12 18-8 6-32 6-40 0 8-2 12-8 12-18v-34c0-12 3-22 8-22Z" fill="#b08c5c" opacity="0.42"/>
+    <path d="M450 318v50M436 386c9 5 19 5 28 0" fill="none" stroke="#8f7038" stroke-opacity="0.5" stroke-width="2"/>
+
+    <path d="M450 430c26 0 46 10 46 22 0 12-22 20-46 20s-46-8-46-20c0-12 20-22 46-22Z" fill="#a8341f"/>
+    <path d="M424 452c14 6 38 6 52 0" fill="none" stroke="#f4e6cb" stroke-opacity="0.6" stroke-width="2"/>
+
+    <path d="M356 494c30 18 60 26 94 26s64-8 94-26" fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round"/>
+    <path d="M398 512c16 8 34 12 52 12s36-4 52-12" fill="none" stroke="#c2a05e" stroke-opacity="0.45" stroke-width="2"/>
+
+    <g fill="none" stroke="url(#gold)" stroke-width="3" stroke-linecap="round">
+      <path d="M292 344c-18-12-24-32-16-48 8-16 26-22 40-16"/>
+      <path d="M608 344c18-12 24-32 16-48-8-16-26-22-40-16"/>
+      <path d="M282 372c-14 16-16 34-8 48"/>
+      <path d="M618 372c14 16 16 34 8 48"/>
+    </g>
+    <g fill="url(#red)">
+      <path d="M276 420c-8 18-8 36 2 50 4-16 12-30 22-38-8-6-16-10-24-12Z"/>
+      <path d="M624 420c8 18 8 36-2 50-4-16-12-30-22-38 8-6 16-10 24-12Z"/>
+    </g>
+  </g>
+
+  <g opacity="0.55">
+    <path d="M0 600c120-40 220-30 320 10s220 40 320 0 200-40 260-14v4H0Z" fill="#0b0908" opacity="0.5"/>
+  </g>
+  <text x="48" y="566" fill="#c2a05e" fill-opacity="0.72" font-family="Songti SC, STSong, serif" font-size="16" letter-spacing="3">川剧脸谱 · 原创插画示意</text>
+</svg>

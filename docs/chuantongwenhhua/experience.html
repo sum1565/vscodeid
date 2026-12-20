@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0f0d0b">
+  <meta name="description" content="蜀韵华章文化体验馆：川剧脸谱绘制、书法、剪纸与蜀绣体验，含互动选择、文化知识问答与体验预约表单。">
+  <title>沉浸巴蜀 · 体验传统｜蜀韵华章</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/experience.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body class="page-experience">
+  <div data-site-header></div>
+
+  <main id="main-content" tabindex="-1">
+    <section class="exp-hero" aria-labelledby="page-title">
+      <div class="exp-hero__grid" aria-hidden="true"></div>
+      <div class="exp-hero__orb" aria-hidden="true"><i></i></div>
+
+      <div class="exp-hero__inner">
+        <p class="exp-hero__eyebrow">CULTURAL EXPERIENCE · HANDS-ON</p>
+        <h1 class="exp-hero__title" id="page-title" data-split>沉浸巴蜀<em>体验传统</em></h1>
+        <p class="exp-hero__sub">从亲手尝试开始，让传统技艺成为可感知的日常。选择一项技艺，先了解它，再动手做一次。</p>
+        <div class="exp-hero__stats">
+          <div class="exp-hero__stat"><strong>04</strong><span>可体验项目</span></div>
+          <div class="exp-hero__stat"><strong>40′—120′</strong><span>单次时长</span></div>
+          <div class="exp-hero__stat"><strong>¥15—100</strong><span>参考费用</span></div>
+          <div class="exp-hero__stat"><strong>05</strong><span>知识问答</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="exp-picker" data-exp-picker aria-labelledby="picker-title">
+      <div class="container">
+        <header class="section-heading" data-reveal>
+          <p class="kicker">选择你的体验 · 点击切换</p>
+          <h2 class="section-title" id="picker-title">四项手艺，四种入门方式</h2>
+          <p class="section-description">左侧选择体验项目，右侧展台会同步呈现对应画面、项目介绍与参考信息。</p>
+        </header>
+
+        <div class="exp-picker__layout">
+          <div class="exp-list" role="group" aria-label="体验项目列表">
+            <button class="exp-item is-active" type="button" data-exp-item="mask" aria-pressed="true"
+              data-tag="戏曲美学 · 色彩与象征" data-title="川剧脸谱绘制"
+              data-text="认识脸谱的色彩寓意与造型特点，在指导下勾线、上色，完成一幅属于自己的川剧脸谱作品。脸谱不是随意涂色，红、黑、白、金各有约定俗成的性格指向。"
+              data-duration="约 60 分钟" data-price="¥30—50" data-level="入门">
+              <span class="exp-item__no">01</span>
+              <span class="exp-item__name">川剧脸谱绘制</span>
+              <span class="exp-item__meta">60 分钟</span>
+            </button>
+            <button class="exp-item" type="button" data-exp-item="calligraphy" aria-pressed="false"
+              data-tag="笔墨修习 · 静心观照" data-title="中国书法体验"
+              data-text="从执笔、运笔和基本笔画开始，体验汉字结构与墨色变化，在一纸一墨之间感受书写的节奏与气韵。第一节课通常只练一横一竖，慢下来才看得见进步。"
+              data-duration="约 60 分钟" data-price="¥20—40" data-level="入门">
+              <span class="exp-item__no">02</span>
+              <span class="exp-item__name">中国书法体验</span>
+              <span class="exp-item__meta">60 分钟</span>
+            </button>
+            <button class="exp-item" type="button" data-exp-item="papercut" aria-pressed="false"
+              data-tag="民间巧艺 · 镂空寄意" data-title="传统剪纸制作"
+              data-text="学习折纸、构图与安全剪刻，通过对称、连续和镂空等方法，把吉祥纹样变成一幅精巧的纸上作品。剪刀与刻刀的使用规范，是体验中的第一课。"
+              data-duration="约 40 分钟" data-price="¥15—30" data-level="入门">
+              <span class="exp-item__no">03</span>
+              <span class="exp-item__name">传统剪纸制作</span>
+              <span class="exp-item__meta">40 分钟</span>
+            </button>
+            <button class="exp-item" type="button" data-exp-item="embroidery" aria-pressed="false"
+              data-tag="丝线艺术 · 针法入门" data-title="蜀绣手工体验"
+              data-text="了解蜀绣针法与配色思路，在老师指导下练习基础针法，慢慢将一枚小纹样绣成可珍藏的手工作品。体验以平针、晕针等基础针法为主。"
+              data-duration="约 120 分钟" data-price="¥50—100" data-level="进阶">
+              <span class="exp-item__no">04</span>
+              <span class="exp-item__name">蜀绣手工体验</span>
+              <span class="exp-item__meta">120 分钟</span>
+            </button>
+          </div>
+
+          <div class="exp-stage">
+            <div class="exp-stage__media">
+              <img class="is-active" data-exp-image="mask" src="images/opera-mask.jpg" alt="红黑金配色的川剧脸谱特写">
+              <img data-exp-image="calligraphy" src="images/calligraphy.jpg" alt="毛笔、宣纸墨迹与朱红印泥" loading="lazy">
+              <img data-exp-image="papercut" src="images/paper-cut.jpg" alt="朱红团花剪纸" loading="lazy">
+              <img data-exp-image="embroidery" src="images/shu-embroidery.jpg" alt="绣绷上的锦鲤与芙蓉蜀绣" loading="lazy">
+              <span class="exp-stage__badge">HANDS-ON STUDIO</span>
+            </div>
+            <div class="exp-stage__body">
+              <p class="exp-stage__tag" data-exp-tag>戏曲美学 · 色彩与象征</p>
+              <h3 class="exp-stage__title" data-exp-title>川剧脸谱绘制</h3>
+              <p class="exp-stage__text" data-exp-text>认识脸谱的色彩寓意与造型特点，在指导下勾线、上色，完成一幅属于自己的川剧脸谱作品。</p>
+              <div class="exp-stage__facts" data-exp-facts>
+                <span>时长 <b>约 60 分钟</b></span>
+                <span>参考费用 <b>¥30—50</b></span>
+                <span>难度 <b>入门</b></span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="exp-flow" aria-labelledby="flow-title">
+      <div class="container">
+        <header class="section-heading" data-reveal>
+          <p class="kicker">到馆之后 · 四步完成</p>
+          <h2 class="section-title" id="flow-title">一次体验的完整流程</h2>
+          <p class="section-description">从认识到完成作品，每一步都有老师陪同讲解，零基础也可以参加。</p>
+        </header>
+
+        <div class="exp-flow__steps">
+          <article class="flow-step" data-reveal>
+            <span class="flow-step__no">01</span>
+            <h3>看一件真东西</h3>
+            <p>先看实物或高清影像，认识材质、工序与成品标准，建立最基本的判断力。</p>
+          </article>
+          <article class="flow-step" data-reveal>
+            <span class="flow-step__no">02</span>
+            <h3>听一段来历</h3>
+            <p>老师讲述技艺的历史与地方背景，理解它为什么长在这片土地上，而不只是"好看"。</p>
+          </article>
+          <article class="flow-step" data-reveal>
+            <span class="flow-step__no">03</span>
+            <h3>动手做一遍</h3>
+            <p>从最基础的动作练起：勾线、运笔、折剪或起针。手会告诉你难在哪里。</p>
+          </article>
+          <article class="flow-step" data-reveal>
+            <span class="flow-step__no">04</span>
+            <h3>带走一件作品</h3>
+            <p>完成并装裱自己的作品，同时留下一份工序记录，方便日后继续练习。</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="exp-quiz" aria-labelledby="quiz-title">
+      <div class="container exp-quiz__layout">
+        <aside class="exp-quiz__aside" data-reveal="left">
+          <p class="kicker">文化知识 · 互动问答</p>
+          <h2 class="section-title" id="quiz-title">你有多了解巴蜀？</h2>
+          <p>五道单选题，覆盖非遗技艺、民俗与历史。选择后立即显示答案与解释，可随时重做。</p>
+          <div class="exp-quiz__meter">
+            <span>当前得分</span>
+            <span class="exp-quiz__score" data-quiz-score>0 / 5</span>
+          </div>
+        </aside>
+
+        <form class="quiz-panel" data-quiz aria-label="巴蜀文化知识问答">
+          <div class="quiz-q" data-quiz-q data-answer="a" data-note="蜀绣常把一根丝线劈成极细的丝缕，再层层叠色，才能表现羽毛与花瓣的通透感。">
+            <p class="quiz-q__title"><span>Q1</span>蜀绣中，把一根丝线分成更细丝缕的工序通常称为？</p>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-opt="a"><b>A</b>劈丝</button>
+              <button class="quiz-option" type="button" data-opt="b"><b>B</b>上浆</button>
+              <button class="quiz-option" type="button" data-opt="c"><b>C</b>提花</button>
+            </div>
+            <p class="quiz-q__feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="quiz-q" data-quiz-q data-answer="b" data-note="红脸多表忠勇，黑脸显刚直，白脸常带奸诈，色彩是舞台与观众长期约定的符号。">
+            <p class="quiz-q__title"><span>Q2</span>川剧脸谱中，红色通常象征人物的哪种性格？</p>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-opt="a"><b>A</b>奸诈多疑</button>
+              <button class="quiz-option" type="button" data-opt="b"><b>B</b>忠勇刚直</button>
+              <button class="quiz-option" type="button" data-opt="c"><b>C</b>悲苦柔弱</button>
+            </div>
+            <p class="quiz-q__feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="quiz-q" data-quiz-q data-answer="a" data-note="鱼嘴分水、飞沙堰泄洪排沙、宝瓶口引水入平原，三者配合构成完整的水利系统。">
+            <p class="quiz-q__title"><span>Q3</span>都江堰的三大主体工程是鱼嘴、飞沙堰和？</p>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-opt="a"><b>A</b>宝瓶口</button>
+              <button class="quiz-option" type="button" data-opt="b"><b>B</b>剑门关</button>
+              <button class="quiz-option" type="button" data-opt="c"><b>C</b>望江楼</button>
+            </div>
+            <p class="quiz-q__feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="quiz-q" data-quiz-q data-answer="c" data-note="外层青篾韧而光洁，多用于承力与表面；内层黄篾柔而吸水，用途并不相同。">
+            <p class="quiz-q__title"><span>Q4</span>竹编选材时，竹子外层"青篾"的特点通常是？</p>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-opt="a"><b>A</b>柔软吸水</button>
+              <button class="quiz-option" type="button" data-opt="b"><b>B</b>容易碎裂</button>
+              <button class="quiz-option" type="button" data-opt="c"><b>C</b>坚韧光洁</button>
+            </div>
+            <p class="quiz-q__feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="quiz-q" data-quiz-q data-answer="a" data-note="自贡以井盐与彩灯闻名，自贡灯会以扎制、裱糊与光影设计著称。">
+            <p class="quiz-q__title"><span>Q5</span>下列哪项是自贡最具代表性的民俗活动？</p>
+            <div class="quiz-options">
+              <button class="quiz-option" type="button" data-opt="a"><b>A</b>自贡灯会</button>
+              <button class="quiz-option" type="button" data-opt="b"><b>B</b>冰灯节</button>
+              <button class="quiz-option" type="button" data-opt="c"><b>C</b>泼水节</button>
+            </div>
+            <p class="quiz-q__feedback" aria-live="polite"></p>
+          </div>
+
+          <div class="quiz-actions">
+            <button class="btn btn--gold" type="button" data-quiz-reset>重新作答 <span aria-hidden="true">↺</span></button>
+            <p class="quiz-result" data-quiz-result role="status" aria-live="polite"></p>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section class="exp-booking" id="booking" aria-labelledby="booking-title">
+      <div class="container">
+        <header class="section-heading" data-reveal>
+          <p class="kicker">体验安排 · 参考信息</p>
+          <h2 class="section-title" id="booking-title">项目一览与预约意向</h2>
+          <p class="section-description">时间与费用为参考信息，实际安排可根据体验场地与课程内容调整。</p>
+        </header>
+
+        <div class="exp-booking__layout">
+          <div data-reveal="left">
+            <div class="exp-table-wrap" role="region" aria-label="文化体验项目、时间与参考费用表" tabindex="0">
+              <table class="exp-table">
+                <thead>
+                  <tr>
+                    <th scope="col">体验项目</th>
+                    <th scope="col">体验时间</th>
+                    <th scope="col">参考费用</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><th scope="row">川剧脸谱绘制</th><td>60 分钟</td><td>¥30—50</td></tr>
+                  <tr><th scope="row">中国书法体验</th><td>60 分钟</td><td>¥20—40</td></tr>
+                  <tr><th scope="row">传统剪纸制作</th><td>40 分钟</td><td>¥15—30</td></tr>
+                  <tr><th scope="row">蜀绣手工体验</th><td>120 分钟</td><td>¥50—100</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="exp-table-note">费用仅作文化体验项目展示示例，具体内容与预约方式请以活动安排为准。</p>
+          </div>
+
+          <div class="booking" data-reveal="right">
+            <h3 class="booking__title">填写体验意向</h3>
+            <p class="booking__intro">本页为静态演示，表单仅做前端校验，不会向服务器发送或保存任何信息。</p>
+
+            <form class="booking-form" data-booking-form>
+              <div class="booking__grid">
+                <div class="booking__field">
+                  <label for="booking-name">姓名 <span aria-hidden="true">*</span></label>
+                  <input id="booking-name" name="name" type="text" autocomplete="name" placeholder="请输入您的姓名" required>
+                </div>
+                <div class="booking__field">
+                  <label for="booking-phone">手机 <span aria-hidden="true">*</span></label>
+                  <input id="booking-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="11 位手机号" pattern="1[3-9][0-9]{9}" aria-describedby="phone-hint" required>
+                  <small id="phone-hint">请输入有效的中国大陆手机号。</small>
+                </div>
+                <div class="booking__field">
+                  <label for="booking-project">体验项目 <span aria-hidden="true">*</span></label>
+                  <select id="booking-project" name="project" required>
+                    <option value="" selected disabled>请选择体验项目</option>
+                    <option value="face-painting">川剧脸谱绘制</option>
+                    <option value="calligraphy">中国书法体验</option>
+                    <option value="paper-cut">传统剪纸制作</option>
+                    <option value="shu-embroidery">蜀绣手工体验</option>
+                  </select>
+                </div>
+                <div class="booking__field">
+                  <label for="booking-date">预约日期 <span aria-hidden="true">*</span></label>
+                  <input id="booking-date" name="date" type="date" required>
+                </div>
+                <div class="booking__field">
+                  <label for="booking-guests">参与人数 <span aria-hidden="true">*</span></label>
+                  <input id="booking-guests" name="participants" type="number" min="1" step="1" value="1" inputmode="numeric" required>
+                  <small>人数至少为 1，须填写整数。</small>
+                </div>
+                <div class="booking__field booking__field--full">
+                  <label for="booking-notes">备注需求</label>
+                  <textarea id="booking-notes" name="notes" rows="3" placeholder="如有特别需求，可在此说明（选填）"></textarea>
+                </div>
+              </div>
+
+              <div class="booking__actions">
+                <button class="btn btn--solid" type="submit">提交体验意向 <span aria-hidden="true">→</span></button>
+                <p class="booking__status" data-booking-status role="status" aria-live="polite"></p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <aside class="exp-strip" aria-label="文化体验快速信息">
+      <div class="exp-strip__cell"><span>今日可约</span><strong>4 项体验</strong></div>
+      <div class="exp-strip__cell"><span>体验时长</span><strong>40 分—2 小时</strong></div>
+      <div class="exp-strip__cell"><span>参考预算</span><strong>¥15—100</strong></div>
+      <a class="exp-strip__link" href="#booking">填写预约意向 <span aria-hidden="true">→</span></a>
+    </aside>
+  </main>
+
+  <div data-site-footer></div>
+</body>
+</html>

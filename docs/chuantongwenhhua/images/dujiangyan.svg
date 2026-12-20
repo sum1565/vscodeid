@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="都江堰水利与川西山水意象插画">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a2a26"/>
+      <stop offset="0.5" stop-color="#2c5a4e"/>
+      <stop offset="1" stop-color="#7d9a86"/>
+    </linearGradient>
+    <linearGradient id="far" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3c6b5d" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#24493f" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="mid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1f3b34"/>
+      <stop offset="1" stop-color="#132420"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8fb9ab" stop-opacity="0.9"/>
+      <stop offset="0.5" stop-color="#cfe3d6" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#6f9b8d" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0d79c"/>
+      <stop offset="1" stop-color="#a9834a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="940" cy="180" r="72" fill="#e6c98a" opacity="0.22"/>
+  <circle cx="940" cy="180" r="40" fill="#f0d79c" opacity="0.35"/>
+
+  <!-- 远山 -->
+  <path d="M0 420l150-150 120 92 96-140 138 150 110-96 130 120 120-70 178 130 158-110v454H0z" fill="url(#far)" opacity="0.55"/>
+  <!-- 中景山 -->
+  <path d="M0 520l132-120 104 74 92-104 126 132 118-82 122 104 112-66 168 118 118-84v308H0z" fill="url(#mid)"/>
+
+  <!-- 云雾 -->
+  <g fill="#e8f2ea" opacity="0.16">
+    <rect x="0" y="392" width="1200" height="26" rx="13"/>
+    <rect x="120" y="448" width="760" height="16" rx="8"/>
+    <rect x="520" y="486" width="680" height="18" rx="9"/>
+  </g>
+
+  <!-- 江面 -->
+  <path d="M0 620h1200v180H0z" fill="#16302b"/>
+  <path d="M0 646c120-20 240 18 360 6s240-44 360-26 240 40 480 20v154H0z" fill="url(#water)" opacity="0.5"/>
+
+  <!-- 分水鱼嘴 -->
+  <path d="M600 560l188 250H412z" fill="#1d3b33" stroke="#c2a05e" stroke-opacity="0.5" stroke-width="2"/>
+  <path d="M600 596l128 196H472z" fill="#27493f"/>
+  <!-- 飞沙堰 -->
+  <path d="M720 690h150l-26 60H746z" fill="#2f574a" stroke="#c2a05e" stroke-opacity="0.32"/>
+  <!-- 宝瓶口 -->
+  <path d="M300 640h84l-18 120h-48z" fill="#22443a" stroke="#c2a05e" stroke-opacity="0.28"/>
+
+  <!-- 水纹 -->
+  <g fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.5">
+    <path d="M60 726c54-18 108-18 162 0s108 18 162 0"/>
+    <path d="M520 760c48-16 96-16 144 0s96 16 144 0"/>
+    <path d="M120 782c40-14 80-14 120 0"/>
+    <path d="M880 726c40-14 80-14 120 0"/>
+  </g>
+
+  <!-- 岸边松与亭 -->
+  <g>
+    <path d="M980 560v110" stroke="#1a2f29" stroke-width="10"/>
+    <path d="M980 560l-52-6 40-34-30-6 42-40 42 40-30 6 40 34z" fill="#1a2f29"/>
+    <path d="M140 580h96l-14-32h-68z" fill="#1a2f29" stroke="#c2a05e" stroke-opacity="0.35"/>
+    <rect x="150" y="580" width="76" height="6" fill="#c2a05e" opacity="0.35"/>
+  </g>
+
+  <text x="70" y="110" fill="#e8f2ea" fill-opacity="0.5" font-family="Georgia, serif" font-size="24" letter-spacing="8">DUJIANGYAN · 256 BC</text>
+  <text x="70" y="152" fill="#f0d79c" fill-opacity="0.65" font-family="Songti SC, serif" font-size="34" letter-spacing="12">深淘滩 · 低作堰</text>
+  <text x="1130" y="752" fill="#c2a05e" fill-opacity="0.4" font-family="Songti SC, serif" font-size="22" letter-spacing="6" text-anchor="end">原创插画 · 示意</text>
+</svg>

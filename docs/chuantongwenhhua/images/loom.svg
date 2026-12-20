@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" width="900" height="600" role="img" aria-label="传统花楼织机结构插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#241c17"/>
+      <stop offset="0.6" stop-color="#12100e"/>
+      <stop offset="1" stop-color="#1f1611"/>
+    </linearGradient>
+    <radialGradient id="lamp" cx="0.5" cy="0.3" r="0.6">
+      <stop offset="0" stop-color="#f0d79c" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#f0d79c" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a5638"/>
+      <stop offset="1" stop-color="#3a2718"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#c9502f"/>
+      <stop offset="0.5" stop-color="#c2a05e"/>
+      <stop offset="1" stop-color="#7d2013"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0d79c"/>
+      <stop offset="1" stop-color="#8c6f38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="900" height="600" fill="url(#bg)"/>
+  <ellipse cx="450" cy="180" rx="360" ry="220" fill="url(#lamp)"/>
+
+  <g stroke="url(#wood)" stroke-width="14" stroke-linecap="round" fill="none">
+    <path d="M150 500V190h600v310"/>
+    <path d="M200 500V210M700 500V210"/>
+    <path d="M150 250h600M150 420h600"/>
+    <path d="M260 250v170M640 250v170"/>
+  </g>
+
+  <!-- 花楼 -->
+  <g stroke="url(#wood)" stroke-width="10" fill="none">
+    <path d="M300 190V96h300v94"/>
+    <path d="M360 96v-26M540 96v-26"/>
+    <path d="M330 150h240" stroke-width="6"/>
+  </g>
+
+  <!-- 经线 -->
+  <g stroke="#e8d4ae" stroke-opacity="0.55" stroke-width="2">
+    <path d="M300 210v290M320 210v290M340 210v290M360 210v290M380 210v290M400 210v290M420 210v290M440 210v290M460 210v290M480 210v290M500 210v290M520 210v290M540 210v290M560 210v290M580 210v290M600 210v290"/>
+  </g>
+
+  <!-- 织成的锦 -->
+  <path d="M300 336h300v70H300z" fill="url(#silk)" opacity="0.9"/>
+  <g fill="#f0d79c" opacity="0.55">
+    <circle cx="340" cy="356" r="5"/><circle cx="380" cy="372" r="5"/><circle cx="420" cy="356" r="5"/><circle cx="460" cy="372" r="5"/><circle cx="500" cy="356" r="5"/><circle cx="540" cy="372" r="5"/><circle cx="580" cy="356" r="5"/>
+  </g>
+  <path d="M300 406h300" stroke="#c2a05e" stroke-opacity="0.5"/>
+
+  <!-- 筘与梭 -->
+  <rect x="292" y="300" width="316" height="12" fill="url(#wood)"/>
+  <g transform="translate(430 275)">
+    <path d="M0 0h90l12 10-12 10H0z" fill="#c2a05e"/>
+    <path d="M22 0v20M52 0v20" stroke="#7a5638"/>
+  </g>
+
+  <!-- 踏板 -->
+  <g stroke="url(#wood)" stroke-width="8" stroke-linecap="round">
+    <path d="M340 500l-40 60M560 500l40 60"/>
+    <path d="M300 560h90M510 560h90"/>
+  </g>
+
+  <!-- 线轴 -->
+  <g>
+    <rect x="700" y="430" width="86" height="60" rx="4" fill="#2b2019" stroke="#c2a05e" stroke-opacity="0.35"/>
+    <g stroke="#c9502f" stroke-width="3">
+      <path d="M712 440v40M726 438v44M740 440v40M754 438v44M768 440v40"/>
+    </g>
+  </g>
+
+  <g fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.45">
+    <path d="M70 520c50-20 100-20 150 0"/>
+    <path d="M680 540c50-20 100-20 150 0"/>
+  </g>
+
+  <text x="60" y="66" fill="#f0d79c" fill-opacity="0.6" font-family="Georgia, serif" font-size="17" letter-spacing="6">LOOM · BROCADE</text>
+  <text x="840" y="560" fill="#c2a05e" fill-opacity="0.45" font-family="Songti SC, serif" font-size="18" letter-spacing="5" text-anchor="end">原创插画 · 示意</text>
+</svg>

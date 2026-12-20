@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">中国传统茶文化意象</title><desc id="desc">青山层叠、竹影摇曳，鎏金茶壶与茶盏置于木案之上。</desc>
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#263d35"/><stop offset=".54" stop-color="#778368"/><stop offset="1" stop-color="#d2b37b"/></linearGradient>
+    <linearGradient id="hill" x2="0" y2="1"><stop stop-color="#9ba17c"/><stop offset="1" stop-color="#354b3c"/></linearGradient>
+    <linearGradient id="pot" x2=".9" y2="1"><stop stop-color="#f0d28b"/><stop offset=".42" stop-color="#a76d37"/><stop offset=".72" stop-color="#d7ae64"/><stop offset="1" stop-color="#68412e"/></linearGradient>
+    <linearGradient id="table" x2="0" y2="1"><stop stop-color="#745036"/><stop offset="1" stop-color="#30231d"/></linearGradient>
+    <radialGradient id="mist"><stop stop-color="#eee2bf" stop-opacity=".66"/><stop offset="1" stop-color="#eee2bf" stop-opacity="0"/></radialGradient>
+    <pattern id="leaf" width="160" height="180" patternUnits="userSpaceOnUse"><path d="M80 165c-3-45 1-87 0-145M80 80c-28-34-48-36-61-24 13 32 34 39 61 24Zm0 31c28-34 48-36 61-24-13 32-34 39-61 24Z" fill="none" stroke="#d6c18d" stroke-width="2" opacity=".36"/></pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h1920v1080H0z"/><ellipse cx="1020" cy="350" rx="920" ry="400" fill="url(#mist)"/>
+  <path d="m0 585 210-275 158 175 200-304 236 340 177-248 236 287 191-300 248 325 145-192 159 213v300H0Z" fill="#344b3f" opacity=".78"/>
+  <path d="m0 690 220-198 198 139 220-229 209 251 213-174 234 214 223-198 205 190v285H0Z" fill="url(#hill)"/>
+  <path d="M0 715c230-63 390 78 610 10 203-62 350-65 525 7 273 111 493-3 785-71v264H0Z" fill="#384c3c"/><path d="M0 0h1920v1080H0z" fill="url(#leaf)" opacity=".7"/>
+  <g fill="none" stroke="#17251f" stroke-linecap="round" opacity=".72"><path d="M160 0c19 170 8 280-20 435m53-260c53-98 97-127 140-123m-151 192c-62-64-109-78-155-53m172 139c52-77 93-100 139-95" stroke-width="15"/><path d="M1755 0c-16 180-4 298 30 447m-49-280c-50-102-95-132-138-130m156 206c61-61 109-72 155-45m-174 137c-49-79-90-104-136-101" stroke-width="15"/></g>
+  <path d="M0 817c424-52 766-43 1116 1 314 40 565 35 804-14v276H0Z" fill="url(#table)"/><path d="M0 822c455-53 795-40 1117 1 303 39 563 35 803-14" fill="none" stroke="#c69b58" stroke-width="8"/>
+  <g transform="translate(1000 696)">
+    <path d="M-108-22c-2-93 40-145 108-145s110 52 108 145c-3 110-49 160-108 160S-105 88-108-22Z" fill="url(#pot)" stroke="#ebcd83" stroke-width="7"/>
+    <path d="M-63-157c4-48 29-71 63-71s59 23 63 71" fill="none" stroke="#d8b46f" stroke-width="18" stroke-linecap="round"/>
+    <path d="M102-72c99-69 166-48 175 4 8 45-46 73-163 63" fill="none" stroke="url(#pot)" stroke-width="32" stroke-linecap="round"/>
+    <path d="M-104-20c-94-80-164-76-177-26-15 58 51 98 181 94" fill="none" stroke="url(#pot)" stroke-width="29" stroke-linecap="round"/>
+    <path d="M-64-81c34 22 94 22 128 0M-71 14c40 23 102 23 142 0" fill="none" stroke="#f1d998" stroke-width="5" opacity=".9"/>
+    <circle cy="-30" r="17" fill="#73472b" stroke="#ebcd83" stroke-width="5"/>
+  </g>
+  <g transform="translate(1322 788)"><path d="M-91 0h182l-20 93c-4 19-17 30-36 30h-70c-19 0-32-11-36-30Z" fill="url(#pot)" stroke="#e4c47d" stroke-width="6"/><ellipse cy="0" rx="91" ry="27" fill="#e7d8b3" stroke="#c89f5b" stroke-width="8"/><ellipse cy="-2" rx="70" ry="16" fill="#6b4932"/><ellipse cy="-7" rx="48" ry="9" fill="#b58d50"/></g>
+  <path d="M1268 713c-33-55 33-70 3-125m100 117c-32-52 31-73 1-126" fill="none" stroke="#f4dfb0" stroke-width="7" stroke-linecap="round" opacity=".62"/>
+  <g fill="#d5bf88" opacity=".72"><circle cx="590" cy="779" r="5"/><circle cx="613" cy="765" r="4"/><circle cx="1428" cy="744" r="5"/><circle cx="1452" cy="757" r="3"/></g>
+</svg>

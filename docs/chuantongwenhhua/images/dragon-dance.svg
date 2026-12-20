@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="舞龙与锣鼓的节庆场景插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#150f0c"/>
+      <stop offset="0.5" stop-color="#3b1713"/>
+      <stop offset="1" stop-color="#7d2013"/>
+    </linearGradient>
+    <linearGradient id="dragon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#c9502f"/>
+      <stop offset="0.5" stop-color="#e6c98a"/>
+      <stop offset="1" stop-color="#a8341f"/>
+    </linearGradient>
+    <radialGradient id="smoke" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd08a" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#7d1c13" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0d79c"/>
+      <stop offset="1" stop-color="#8c6f38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <ellipse cx="600" cy="380" rx="520" ry="320" fill="url(#smoke)"/>
+
+  <!-- 建筑剪影 -->
+  <g fill="#0e0a08" opacity="0.85">
+    <path d="M0 470h300l-40-96H40zM300 470h260l-34-80H334zM940 470h260l-34-80H974z"/>
+  </g>
+  <g fill="#c2a05e" opacity="0.16">
+    <rect x="80" y="392" width="10" height="70"/><rect x="160" y="392" width="10" height="70"/><rect x="240" y="392" width="10" height="70"/>
+    <rect x="1010" y="392" width="10" height="70"/><rect x="1090" y="392" width="10" height="70"/>
+  </g>
+
+  <!-- 龙身 -->
+  <path d="M60 520c90-120 220 40 320-40s180-150 300-70 130 130 300 40" fill="none" stroke="#7d2013" stroke-width="52" stroke-linecap="round" opacity="0.85"/>
+  <path d="M60 520c90-120 220 40 320-40s180-150 300-70 130 130 300 40" fill="none" stroke="url(#dragon)" stroke-width="30" stroke-linecap="round"/>
+  <g stroke="#f0d79c" stroke-width="2" opacity="0.55" fill="none">
+    <path d="M140 500l-16 40M240 512l-10 44M330 480l-4 44M420 452l10 42M520 424l16 38M620 420l22 34M720 444l24 30M820 486l22 28M920 526l18 26"/>
+  </g>
+
+  <!-- 龙头 -->
+  <g transform="translate(1010 500) rotate(-14)">
+    <path d="M0 0c40-46 112-58 156-20 30 26 30 62 2 84-34 26-102 24-140-6z" fill="#a8341f" stroke="#f0d79c" stroke-opacity="0.5" stroke-width="2"/>
+    <circle cx="118" cy="14" r="12" fill="#f0d79c"/>
+    <circle cx="118" cy="14" r="5" fill="#150f0c"/>
+    <path d="M60-34c10-40 32-56 60-52-18 16-28 34-30 58z" fill="#c2a05e"/>
+    <path d="M22 26c-34 6-52 22-58 44 22-6 42-4 58 6z" fill="#c9502f" stroke="#f0d79c" stroke-opacity="0.4"/>
+    <path d="M12 52c-6 26 2 44 18 56 0-22 8-38 22-48z" fill="#e6c98a" opacity="0.7"/>
+  </g>
+
+  <!-- 锣鼓与人群 -->
+  <g>
+    <ellipse cx="300" cy="640" rx="60" ry="60" fill="#8c2a1c" stroke="#c2a05e" stroke-opacity="0.5" stroke-width="3"/>
+    <ellipse cx="300" cy="640" rx="40" ry="40" fill="#a8341f" stroke="#f0d79c" stroke-opacity="0.35"/>
+    <rect x="288" y="700" width="24" height="90" fill="#1a1411"/>
+    <path d="M240 560l60 40M360 560l-60 40" stroke="#c2a05e" stroke-width="5" stroke-opacity="0.5"/>
+  </g>
+  <g fill="#080605">
+    <circle cx="140" cy="650" r="20"/><path d="M118 672h44l14 100h-72z"/>
+    <circle cx="210" cy="672" r="17"/><path d="M191 692h38l12 86h-62z"/>
+    <circle cx="460" cy="660" r="18"/><path d="M440 682h40l12 96h-64z"/>
+    <circle cx="540" cy="680" r="16"/><path d="M522 698h36l10 80h-56z"/>
+    <circle cx="620" cy="666" r="19"/><path d="M599 688h42l12 90h-66z"/>
+    <circle cx="700" cy="684" r="15"/><path d="M683 700h34l10 76h-54z"/>
+    <circle cx="800" cy="670" r="18"/><path d="M780 692h40l12 86h-64z"/>
+    <circle cx="880" cy="692" r="15"/><path d="M863 708h34l10 70h-54z"/>
+  </g>
+
+  <!-- 前景火盆 -->
+  <g>
+    <path d="M480 760h120l-16-40H496z" fill="#1a1411"/>
+    <path d="M500 720c14-32 44-32 58 0 10-26 34-26 42 0z" fill="#e6c98a" opacity="0.7"/>
+  </g>
+
+  <!-- 金色纹 -->
+  <g fill="none" stroke="url(#gold)" stroke-width="2" opacity="0.4">
+    <path d="M40 700c40-20 80-20 120 0s80 20 120 0"/>
+    <path d="M1000 710c40-20 80-20 120 0s80 20 120 0"/>
+  </g>
+
+  <text x="70" y="110" fill="#f0d79c" fill-opacity="0.7" font-family="Songti SC, serif" font-size="38" letter-spacing="14">龙腾乡里</text>
+  <text x="70" y="148" fill="#e8d4ae" fill-opacity="0.35" font-family="Georgia, serif" font-size="18" letter-spacing="8">DRAGON DANCE · FOLK FESTIVAL</text>
+  <text x="1130" y="758" fill="#c2a05e" fill-opacity="0.4" font-family="Songti SC, serif" font-size="22" letter-spacing="6" text-anchor="end">原创插画 · 示意</text>
+</svg>

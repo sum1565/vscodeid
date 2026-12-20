@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080" role="img" aria-labelledby="title desc">
+  <title id="title">川剧艺术意象</title><desc id="desc">戏台帷幕与彩绘戏曲脸谱，展现川剧舞台艺术。</desc>
+  <defs>
+    <linearGradient id="stage" x2="0" y2="1"><stop stop-color="#20151a"/><stop offset=".55" stop-color="#48201f"/><stop offset="1" stop-color="#120f14"/></linearGradient>
+    <linearGradient id="curtain" x2="1"><stop stop-color="#520e17"/><stop offset=".5" stop-color="#a3242b"/><stop offset="1" stop-color="#470d16"/></linearGradient>
+    <linearGradient id="mask" x2=".8" y2="1"><stop stop-color="#f5d894"/><stop offset=".48" stop-color="#d3a756"/><stop offset="1" stop-color="#87512e"/></linearGradient>
+    <radialGradient id="spot"><stop stop-color="#f4d18c" stop-opacity=".4"/><stop offset="1" stop-color="#f4d18c" stop-opacity="0"/></radialGradient>
+    <pattern id="cloud" width="150" height="88" patternUnits="userSpaceOnUse"><path d="M4 62c0-17 13-27 29-22 5-23 38-25 47-5 24-6 39 22 22 38H24C12 73 4 69 4 62Z" fill="none" stroke="#e2bb72" stroke-width="2" opacity=".4"/></pattern>
+  </defs>
+  <path fill="url(#stage)" d="M0 0h1920v1080H0z"/><ellipse cx="1120" cy="470" rx="700" ry="610" fill="url(#spot)"/>
+  <path fill="url(#curtain)" d="M0 0h1920v235c-120 115-226 112-350 0-145 120-255 116-385 0-130 110-245 112-385 0-125 116-250 115-390 0-140 118-270 120-410 0V0Z"/>
+  <path fill="url(#cloud)" d="M0 0h1920v1080H0z" opacity=".8"/><path d="M0 225c145 120 270 120 410 0 140 115 265 116 390 0 140 112 255 110 385 0 130 116 240 120 385 0 124 112 230 115 350 0" fill="none" stroke="#d5a856" stroke-width="5" opacity=".75"/>
+  <g transform="translate(1170 568)">
+    <path d="M0-278c-118 0-208 89-208 207 0 134 99 259 208 319 109-60 208-185 208-319C208-189 118-278 0-278Z" fill="url(#mask)" stroke="#f1d18a" stroke-width="8"/>
+    <path d="M-164-150c42-65 93-83 164-61 71-22 122-4 164 61-55 10-89 40-105 91-25-38-45-55-59-52-14-3-34 14-59 52-16-51-50-81-105-91Z" fill="#8e1724" stroke="#42151b" stroke-width="7"/>
+    <path d="M-160-137c48 17 77 48 88 93-33-19-61-18-85 3-16-30-17-62-3-96Zm320 0c-48 17-77 48-88 93 33-19 61-18 85 3 16-30 17-62 3-96Z" fill="#e9cc8d" stroke="#5d2524" stroke-width="7"/>
+    <path d="M-126-90c25-16 51-14 76 8m100-8c-25-16-51-14-76 8" fill="none" stroke="#20151a" stroke-width="14" stroke-linecap="round"/>
+    <ellipse cx="-88" cy="-45" rx="24" ry="14" fill="#191317"/><ellipse cx="88" cy="-45" rx="24" ry="14" fill="#191317"/>
+    <path d="M0-37c-43 47-46 90 0 121 46-31 43-74 0-121Z" fill="#a41e29" stroke="#45131c" stroke-width="7"/>
+    <path d="M-106 76c45 27 81 30 106 9 25 21 61 18 106-9-11 71-45 114-106 127-61-13-95-56-106-127Z" fill="#6c1420" stroke="#3b141a" stroke-width="7"/>
+    <path d="M-52 112h104m-92 22h80" stroke="#efcf88" stroke-width="8" stroke-linecap="round"/>
+    <path d="M-244 208c76 42 158 61 244 61s168-19 244-61" fill="none" stroke="#d5a856" stroke-width="4"/>
+  </g>
+  <path d="M0 915h1920v165H0z" fill="#171116"/><path d="M0 915h1920" stroke="#d8ad61" stroke-width="5"/><g fill="#d5a856"><circle cx="280" cy="965" r="5"/><circle cx="1640" cy="965" r="5"/><circle cx="960" cy="965" r="5"/></g>
+</svg>

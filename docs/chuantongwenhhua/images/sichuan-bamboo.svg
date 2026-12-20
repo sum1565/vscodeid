@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 600" role="img" aria-labelledby="title desc">
+  <title id="title">四川竹编工艺</title><desc id="desc">竹篾交错编织成精细纹理的传统竹编器物。</desc>
+  <defs>
+    <linearGradient id="back" x2="0" y2="1"><stop stop-color="#d4c6a1"/><stop offset="1" stop-color="#78634a"/></linearGradient>
+    <linearGradient id="bamboo" x2="0" y2="1"><stop stop-color="#f2dda5"/><stop offset=".5" stop-color="#bd8a4c"/><stop offset="1" stop-color="#765032"/></linearGradient>
+    <pattern id="weave" width="34" height="34" patternUnits="userSpaceOnUse"><path d="M0 5h34M0 17h34M0 29h34" stroke="#f4dda2" stroke-width="9"/><path d="M5 0v34M17 0v34M29 0v34" stroke="#8e6039" stroke-width="9"/><path d="M0 5h34M5 0v34" stroke="#d5a666" stroke-width="2"/></pattern>
+    <clipPath id="basket"><path d="M150 190Q450 120 750 190L685 510Q450 565 215 510Z"/></clipPath>
+  </defs>
+  <path fill="url(#back)" d="M0 0h900v600H0z"/><path d="M0 476c225-48 476-48 900 0v124H0Z" fill="#503c2f" opacity=".45"/>
+  <ellipse cx="450" cy="510" rx="322" ry="40" fill="#3e3027" opacity=".35"/>
+  <path d="M150 190Q450 120 750 190L685 510Q450 565 215 510Z" fill="url(#bamboo)" stroke="#69472c" stroke-width="13"/>
+  <g clip-path="url(#basket)" opacity=".96"><path fill="url(#weave)" d="M125 160h650v390H125z"/><path d="M130 218c195-70 444-71 640 0M150 290c182-67 418-68 600 0M170 364c168-60 390-60 560 0M190 438c150-52 350-52 520 0" fill="none" stroke="#f1d795" stroke-width="9" opacity=".75"/></g>
+  <path d="M150 190Q450 120 750 190M215 510Q450 565 685 510" fill="none" stroke="#f4dda5" stroke-width="18"/>
+  <path d="M248 176c10-88 69-124 202-124s192 36 202 124" fill="none" stroke="url(#bamboo)" stroke-width="18"/>
+  <path d="M226 196c122-40 326-40 448 0" fill="none" stroke="#69472c" stroke-width="5"/>
+  <g fill="#e6c989" opacity=".82"><circle cx="190" cy="119" r="5"/><circle cx="709" cy="97" r="4"/><circle cx="780" cy="282" r="5"/><circle cx="110" cy="358" r="4"/><circle cx="620" cy="82" r="3"/></g>
+</svg>

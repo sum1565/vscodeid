@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" role="img" aria-labelledby="title desc">
+  <title id="title">巴蜀民俗节庆意象</title><desc id="desc">夜色中悬挂朱红灯笼，远处层叠山影与古镇屋檐交相辉映。</desc>
+  <defs>
+    <linearGradient id="night" x2="0" y2="1"><stop stop-color="#292a35"/><stop offset=".58" stop-color="#63302c"/><stop offset="1" stop-color="#d0914b"/></linearGradient>
+    <linearGradient id="lamp" x2="0" y2="1"><stop stop-color="#e85436"/><stop offset=".55" stop-color="#a41620"/><stop offset="1" stop-color="#6c111c"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#f5bd66" stop-opacity=".72"/><stop offset="1" stop-color="#f5bd66" stop-opacity="0"/></radialGradient>
+  </defs>
+  <path fill="url(#night)" d="M0 0h1200v800H0z"/><circle cx="600" cy="285" r="330" fill="url(#light)"/>
+  <path d="M0 445 160 328l130 86 165-143 170 128 165-139 170 115 120-78 120 98v405H0Z" fill="#37433f" opacity=".8"/>
+  <path d="M0 550 190 443l160 81 180-115 180 106 164-102 146 84 180-108v411H0Z" fill="#28332f"/>
+  <path d="M0 645h1200v155H0z" fill="#211e20"/>
+  <g fill="#251a1b" stroke="#d5a35b" stroke-width="5"><path d="M120 522h960v22H120zM155 545v170m890-170v170M390 545v170m420-170v170"/><path d="m94 522 87-76 87 76m430 0 87-76 87 76m-284 0 67-58 67 58"/></g>
+  <g stroke="#e1b466" stroke-width="6" fill="none"><path d="M245 0v118m710-118v152m-385-152v96"/></g>
+  <g transform="translate(245 170)"><ellipse cy="70" rx="77" ry="94" fill="url(#light)"/><path d="M-43 4h86l16 22v82l-16 20h-86l-16-20V26Z" fill="url(#lamp)" stroke="#e6b968" stroke-width="7"/><path d="M-47 20h94m-94 89h94M0-15v-25m0 168v31m-17 0h34" stroke="#e8c276" stroke-width="6"/><path d="M-12 44h24v30h-24z" fill="none" stroke="#f3d996" stroke-width="4"/></g>
+  <g transform="translate(955 210) scale(.8)"><ellipse cy="70" rx="77" ry="94" fill="url(#light)"/><path d="M-43 4h86l16 22v82l-16 20h-86l-16-20V26Z" fill="url(#lamp)" stroke="#e6b968" stroke-width="7"/><path d="M-47 20h94m-94 89h94M0-15v-25m0 168v31m-17 0h34" stroke="#e8c276" stroke-width="6"/><path d="M-12 44h24v30h-24z" fill="none" stroke="#f3d996" stroke-width="4"/></g>
+  <g fill="#e4c078"><circle cx="503" cy="200" r="5"/><circle cx="548" cy="172" r="3"/><circle cx="695" cy="235" r="4"/><circle cx="755" cy="175" r="3"/><circle cx="410" cy="305" r="3"/><circle cx="828" cy="318" r="4"/></g>
+</svg>

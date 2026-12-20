@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="川南江边古镇与吊脚楼意象插画">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#cfd9cd"/>
+      <stop offset="0.55" stop-color="#a8bda9"/>
+      <stop offset="1" stop-color="#7f9a86"/>
+    </linearGradient>
+    <linearGradient id="hill" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4d7361" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#2c5a4e" stop-opacity="0.9"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#6f9b8d"/>
+      <stop offset="1" stop-color="#2c5a4e"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4a3325"/>
+      <stop offset="1" stop-color="#241a13"/>
+    </linearGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2019"/>
+      <stop offset="1" stop-color="#14100d"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#f0d79c"/>
+      <stop offset="1" stop-color="#8c6f38"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#sky)"/>
+  <circle cx="260" cy="150" r="60" fill="#f6f1e7" opacity="0.35"/>
+
+  <!-- 远山 -->
+  <path d="M0 380l160-140 130 100 120-140 150 156 130-96 160 120 130-70 220 140v200H0z" fill="url(#hill)" opacity="0.5"/>
+  <path d="M0 450l180-110 140 84 150-96 170 110 160-70 200 100 200-60v240H0z" fill="#3c6355" opacity="0.65"/>
+
+  <!-- 雾 -->
+  <g fill="#f6f1e7" opacity="0.3">
+    <rect x="0" y="420" width="1200" height="18" rx="9"/>
+    <rect x="120" y="458" width="820" height="12" rx="6"/>
+  </g>
+
+  <!-- 江水 -->
+  <path d="M0 540h1200v260H0z" fill="url(#water)"/>
+  <g fill="none" stroke="#f6f1e7" stroke-opacity="0.3" stroke-width="2">
+    <path d="M40 610c60-14 120-14 180 0s120 14 180 0"/>
+    <path d="M300 670c60-14 120-14 180 0s120 14 180 0"/>
+    <path d="M760 620c60-14 120-14 180 0s120 14 180 0"/>
+    <path d="M120 740c60-14 120-14 180 0s120 14 180 0"/>
+    <path d="M640 750c60-14 120-14 180 0s120 14 180 0"/>
+  </g>
+
+  <!-- 吊脚楼 -->
+  <g>
+    <path d="M120 560V380h250v180z" fill="url(#wood)"/>
+    <path d="M96 380l150-84 150 84z" fill="url(#roof)"/>
+    <path d="M120 380h250" stroke="#c2a05e" stroke-opacity="0.4" stroke-width="2"/>
+    <g fill="#c2a05e" opacity="0.35">
+      <rect x="156" y="420" width="48" height="52"/><rect x="228" y="420" width="48" height="52"/><rect x="300" y="420" width="40" height="52"/>
+    </g>
+    <g stroke="#c2a05e" stroke-opacity="0.28" stroke-width="3">
+      <path d="M136 560v96M180 560v110M230 560v118M282 560v110M338 560v96"/>
+      <path d="M128 604h218M128 650h218"/>
+    </g>
+  </g>
+
+  <g>
+    <path d="M760 560V400h230v160z" fill="url(#wood)"/>
+    <path d="M740 400l135-76 135 76z" fill="url(#roof)"/>
+    <g fill="#c2a05e" opacity="0.3">
+      <rect x="792" y="436" width="44" height="48"/><rect x="858" y="436" width="44" height="48"/><rect x="924" y="436" width="40" height="48"/>
+    </g>
+    <g stroke="#c2a05e" stroke-opacity="0.26" stroke-width="3">
+      <path d="M776 560v100M820 560v112M866 560v118M912 560v112M962 560v100"/>
+      <path d="M770 606h206M770 652h206"/>
+    </g>
+  </g>
+
+  <!-- 石阶码头 -->
+  <g stroke="#c2a05e" stroke-opacity="0.3" stroke-width="2">
+    <path d="M470 560h210v240H470z" fill="#3a4a40" fill-opacity="0.5" stroke="none"/>
+    <path d="M470 600h210M470 640h210M470 680h210M470 720h210M470 760h210"/>
+  </g>
+
+  <!-- 乌篷船 -->
+  <g transform="translate(520 640)">
+    <path d="M0 40c40 20 180 20 220 0l-24 34H24z" fill="#241a13"/>
+    <path d="M50 36c30-34 90-34 120 0z" fill="#3c4a40" stroke="#c2a05e" stroke-opacity="0.4"/>
+    <path d="M40 74v40M180 74v40" stroke="#c2a05e" stroke-opacity="0.3" stroke-width="3"/>
+  </g>
+
+  <!-- 灯笼 -->
+  <g fill="#a8341f" stroke="#f0d79c" stroke-opacity="0.4">
+    <ellipse cx="200" cy="420" rx="20" ry="26"/>
+    <ellipse cx="320" cy="420" rx="20" ry="26"/>
+    <ellipse cx="866" cy="440" rx="18" ry="24"/>
+    <ellipse cx="962" cy="440" rx="18" ry="24"/>
+  </g>
+
+  <!-- 前景竹叶 -->
+  <g fill="#1f3b34" opacity="0.8">
+    <path d="M40 800c20-80 10-160-20-220 46 54 62 138 46 220z"/>
+    <path d="M70 700c40-30 90-40 140-30-44 16-96 26-140 30z"/>
+    <path d="M60 640c36-38 80-58 130-60-40 26-88 46-130 60z"/>
+  </g>
+
+  <text x="1130" y="100" fill="#1f2f28" fill-opacity="0.6" font-family="Songti SC, serif" font-size="34" letter-spacing="12" text-anchor="end">川南江镇</text>
+  <text x="1130" y="136" fill="#1f2f28" fill-opacity="0.35" font-family="Georgia, serif" font-size="17" letter-spacing="7" text-anchor="end">RIVER TOWN · SOUTH SICHUAN</text>
+  <text x="1130" y="762" fill="#f6f1e7" fill-opacity="0.4" font-family="Songti SC, serif" font-size="20" letter-spacing="6" text-anchor="end">原创插画 · 示意</text>
+</svg>

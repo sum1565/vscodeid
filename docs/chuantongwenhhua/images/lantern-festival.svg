@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800" role="img" aria-label="元宵灯会街巷与红灯笼意象插画">
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d0b0a"/>
+      <stop offset="0.55" stop-color="#241114"/>
+      <stop offset="1" stop-color="#4b1a17"/>
+    </linearGradient>
+    <linearGradient id="lantern" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e05a37"/>
+      <stop offset="0.6" stop-color="#b32f1e"/>
+      <stop offset="1" stop-color="#7d1c13"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#ffd08a" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#c9502f" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="roof" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1411"/>
+      <stop offset="1" stop-color="#0c0a09"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="800" fill="url(#night)"/>
+  <circle cx="600" cy="470" r="330" fill="url(#glow)" opacity="0.55"/>
+
+  <!-- 远处屋顶 -->
+  <g fill="url(#roof)">
+    <path d="M0 470h240l-30-70H30z"/>
+    <path d="M240 470h260l-34-84H274z"/>
+    <path d="M700 470h260l-34-84H734z"/>
+    <path d="M960 470h240l-30-70H990z"/>
+  </g>
+  <g fill="#c2a05e" opacity="0.28">
+    <rect x="60" y="420" width="12" height="50"/><rect x="120" y="420" width="12" height="50"/><rect x="180" y="420" width="12" height="50"/>
+    <rect x="320" y="410" width="12" height="60"/><rect x="390" y="410" width="12" height="60"/><rect x="460" y="410" width="12" height="60"/>
+    <rect x="740" y="410" width="12" height="60"/><rect x="810" y="410" width="12" height="60"/><rect x="880" y="410" width="12" height="60"/>
+    <rect x="1010" y="420" width="12" height="50"/><rect x="1070" y="420" width="12" height="50"/><rect x="1130" y="420" width="12" height="50"/>
+  </g>
+
+  <!-- 灯笼串 -->
+  <g stroke="#c2a05e" stroke-opacity="0.45" fill="none">
+    <path d="M40 150c220 40 420 30 560 10s360-30 560 0"/>
+    <path d="M40 250c240 30 420 20 560 4s340-20 560 6"/>
+  </g>
+  <g>
+    <g fill="url(#lantern)" stroke="#f0d79c" stroke-opacity="0.35">
+      <ellipse cx="180" cy="196" rx="34" ry="44"/>
+      <ellipse cx="420" cy="182" rx="30" ry="40"/>
+      <ellipse cx="600" cy="174" rx="38" ry="50"/>
+      <ellipse cx="790" cy="184" rx="30" ry="40"/>
+      <ellipse cx="1020" cy="198" rx="34" ry="44"/>
+      <ellipse cx="300" cy="292" rx="26" ry="34"/>
+      <ellipse cx="700" cy="278" rx="26" ry="34"/>
+      <ellipse cx="960" cy="292" rx="26" ry="34"/>
+      <ellipse cx="90" cy="296" rx="24" ry="32"/>
+    </g>
+    <g fill="#f0d79c" opacity="0.5">
+      <rect x="174" y="146" width="12" height="8"/><rect x="174" y="236" width="12" height="8"/>
+      <rect x="414" y="138" width="12" height="8"/><rect x="414" y="220" width="12" height="8"/>
+      <rect x="594" y="118" width="12" height="8"/><rect x="594" y="222" width="12" height="8"/>
+      <rect x="784" y="140" width="12" height="8"/><rect x="784" y="222" width="12" height="8"/>
+      <rect x="1014" y="148" width="12" height="8"/><rect x="1014" y="236" width="12" height="8"/>
+    </g>
+    <g stroke="#f0d79c" stroke-width="2" opacity="0.5">
+      <path d="M180 240v26M420 222v24M600 224v28M790 224v24M1020 242v24"/>
+      <path d="M300 326v20M700 312v20M960 326v20M90 328v18"/>
+    </g>
+  </g>
+
+  <!-- 街面 -->
+  <path d="M0 470h1200v330H0z" fill="#100c0a"/>
+  <path d="M470 470h260l180 330H290z" fill="#1c1410" opacity="0.85"/>
+  <g stroke="#c2a05e" stroke-opacity="0.22">
+    <path d="M470 470l-180 330M730 470l180 330M600 470v330M600 560h400M600 650h520M600 740h640" stroke-opacity="0.13"/>
+  </g>
+
+  <!-- 人影 -->
+  <g fill="#070605">
+    <circle cx="400" cy="640" r="16"/><path d="M382 660h36l10 90h-56z"/>
+    <circle cx="470" cy="622" r="14"/><path d="M454 640h32l8 80h-48z"/>
+    <circle cx="700" cy="650" r="18"/><path d="M680 672h40l10 86h-60z"/>
+    <circle cx="760" cy="632" r="14"/><path d="M744 650h32l8 80h-48z"/>
+    <circle cx="820" cy="660" r="16"/><path d="M802 680h36l10 78h-56z"/>
+  </g>
+
+  <!-- 前景灯 -->
+  <ellipse cx="1080" cy="600" rx="70" ry="88" fill="url(#lantern)" stroke="#f0d79c" stroke-opacity="0.4" stroke-width="2"/>
+  <rect x="1064" y="500" width="32" height="16" fill="#c2a05e" opacity="0.6"/>
+  <rect x="1064" y="680" width="32" height="16" fill="#c2a05e" opacity="0.6"/>
+  <path d="M1080 696v54" stroke="#c2a05e" stroke-width="3" stroke-opacity="0.5"/>
+
+  <text x="70" y="96" fill="#f0d79c" fill-opacity="0.75" font-family="Songti SC, serif" font-size="40" letter-spacing="14">上元灯会</text>
+  <text x="70" y="134" fill="#e8d4ae" fill-opacity="0.35" font-family="Georgia, serif" font-size="18" letter-spacing="8">LANTERN FESTIVAL · SICHUAN</text>
+  <text x="1130" y="760" fill="#c2a05e" fill-opacity="0.4" font-family="Songti SC, serif" font-size="22" letter-spacing="6" text-anchor="end">原创插画 · 示意</text>
+</svg>

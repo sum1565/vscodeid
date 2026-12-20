@@ -1,0 +1,673 @@
+/* ==========================================================================
+   非遗文化 · culture.html
+   朱砂—墨黑渐变横幅 / 交错展柜 / 工艺步骤 / 历史脉络 / 影像 / 知识
+   ========================================================================== */
+
+.page-culture { background: var(--paper); }
+
+/* ---------- 页面横幅 ---------- */
+.culture-hero {
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  min-height: clamp(520px, 74vh, 760px);
+  padding: calc(var(--header-h) + 60px) 0 clamp(44px, 7vh, 84px);
+  overflow: hidden;
+  color: var(--on-dark);
+  background:
+    linear-gradient(115deg, var(--cinnabar-deep) 0%, #4a1a12 42%, var(--ink) 100%);
+}
+
+.culture-hero__layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0.28;
+  background-size: cover;
+  background-position: center;
+  mix-blend-mode: luminosity;
+  filter: contrast(1.1);
+}
+
+.culture-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background:
+    radial-gradient(70% 90% at 82% 18%, rgba(226, 189, 116, 0.24), transparent 60%),
+    linear-gradient(180deg, rgba(10, 8, 7, 0.4), transparent 40%, rgba(10, 8, 7, 0.72));
+}
+
+.culture-hero::after {
+  content: "非";
+  position: absolute;
+  top: 50%;
+  right: 4vw;
+  font-family: var(--font-serif);
+  font-size: clamp(260px, 40vw, 560px);
+  line-height: 1;
+  color: rgba(226, 201, 138, 0.06);
+  transform: translateY(-50%);
+  pointer-events: none;
+}
+
+.culture-hero__inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.culture-hero__eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 24px;
+  font-family: var(--font-latin);
+  font-size: 0.72rem;
+  letter-spacing: 0.4em;
+  color: var(--gold-bright);
+}
+
+.culture-hero__eyebrow::before {
+  content: "";
+  width: 42px;
+  height: 1px;
+  background: var(--gold);
+}
+
+.culture-hero__title {
+  font-size: clamp(2.6rem, 7vw, 6rem);
+  line-height: 1.08;
+  letter-spacing: 0.12em;
+  text-shadow: 0 22px 60px rgba(0, 0, 0, 0.5);
+}
+
+.culture-hero__title em {
+  font-style: normal;
+  color: var(--gold-bright);
+}
+
+.culture-hero__sub {
+  margin-top: 22px;
+  font-family: var(--font-serif);
+  font-size: clamp(0.95rem, 1.4vw, 1.18rem);
+  letter-spacing: 0.24em;
+  color: var(--on-dark-soft);
+}
+
+.culture-hero__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px 40px;
+  margin-top: clamp(32px, 5vh, 54px);
+  padding-top: 22px;
+  border-top: 1px solid rgba(194, 160, 94, 0.26);
+  font-size: 0.72rem;
+  letter-spacing: 0.2em;
+  color: var(--on-dark-mute);
+}
+
+.culture-hero__meta b {
+  color: var(--gold-bright);
+  font-weight: 500;
+}
+
+/* ---------- 序言 ---------- */
+.culture-intro {
+  position: relative;
+  padding: clamp(60px, 8vw, 110px) 0;
+  background: var(--paper);
+}
+
+.culture-intro__grid {
+  display: grid;
+  grid-template-columns: 120px 1fr 260px;
+  gap: clamp(24px, 4vw, 56px);
+  align-items: start;
+}
+
+.culture-intro__label {
+  position: sticky;
+  top: calc(var(--header-h) + 40px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  color: var(--text-mute);
+}
+
+.culture-intro__label .vertical-note { color: var(--text-mute); }
+
+.culture-intro__label-line {
+  width: 1px;
+  height: 90px;
+  background: linear-gradient(180deg, var(--gold), transparent);
+}
+
+.culture-intro__title {
+  margin-bottom: 26px;
+  font-size: clamp(1.9rem, 3.4vw, 2.9rem);
+  letter-spacing: 0.05em;
+}
+
+.culture-intro__lead {
+  margin-bottom: 26px;
+  padding-left: 20px;
+  border-left: 2px solid var(--cinnabar);
+  font-family: var(--font-serif);
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  line-height: 1.95;
+  color: var(--cinnabar-deep);
+}
+
+.culture-intro__copy {
+  column-count: 2;
+  column-gap: clamp(24px, 3.4vw, 48px);
+  color: var(--text-soft);
+  font-size: 0.94rem;
+  line-height: 2.05;
+}
+
+.culture-intro__copy p { break-inside: avoid; }
+
+.culture-intro__copy p:first-child::first-letter {
+  float: left;
+  margin: 8px 10px 0 0;
+  font-family: var(--font-serif);
+  font-size: 3.1rem;
+  line-height: 0.84;
+  color: var(--cinnabar);
+}
+
+.culture-intro__aside {
+  padding: 26px;
+  background: var(--paper-2);
+  border-top: 2px solid var(--cinnabar);
+}
+
+.culture-intro__aside h3 {
+  margin-bottom: 14px;
+  font-size: 1rem;
+  letter-spacing: 0.12em;
+}
+
+.culture-intro__facts {
+  display: grid;
+  gap: 14px;
+}
+
+.culture-intro__facts li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 12px;
+  font-size: 0.8rem;
+  color: var(--text-soft);
+  border-bottom: 1px dashed var(--paper-3);
+}
+
+.culture-intro__facts li:last-child { border-bottom: 0; padding-bottom: 0; }
+
+.culture-intro__facts b {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  color: var(--cinnabar);
+  font-weight: 600;
+}
+
+/* ---------- 展柜目录（侧栏） ---------- */
+.exhibits {
+  position: relative;
+  padding: clamp(50px, 7vw, 96px) 0 clamp(60px, 8vw, 110px);
+  background: var(--paper-2);
+}
+
+.exhibits__head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: clamp(30px, 4vw, 52px);
+}
+
+.exhibits__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.exhibits__nav a {
+  padding: 8px 16px;
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  color: var(--text-soft);
+  border: 1px solid var(--paper-3);
+  transition: all 0.3s var(--ease);
+}
+
+.exhibits__nav a:hover,
+.exhibits__nav a.is-active {
+  color: var(--paper);
+  background: var(--cinnabar);
+  border-color: var(--cinnabar);
+}
+
+/* ---------- 单个展项（左右交错） ---------- */
+.exhibit {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.02fr 0.98fr;
+  gap: clamp(26px, 5vw, 76px);
+  align-items: center;
+  padding: clamp(34px, 4.6vw, 64px) 0;
+  border-top: 1px solid var(--paper-3);
+}
+
+.exhibit:first-of-type { border-top: 0; }
+
+.exhibit--reverse .exhibit__figure { order: 2; }
+.exhibit--reverse .exhibit__body { order: 1; }
+
+.exhibit__figure {
+  position: relative;
+  overflow: hidden;
+}
+
+.exhibit__figure img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  transition: transform 1.2s var(--ease);
+}
+
+.exhibit:hover .exhibit__figure img { transform: scale(1.04); }
+
+.exhibit__figure::before {
+  content: "";
+  position: absolute;
+  inset: 14px;
+  z-index: 2;
+  border: 1px solid rgba(246, 241, 231, 0.4);
+  pointer-events: none;
+}
+
+.exhibit__no {
+  position: absolute;
+  top: 14px;
+  left: 16px;
+  z-index: 3;
+  font-family: var(--font-latin);
+  font-size: clamp(2.2rem, 4.6vw, 4rem);
+  line-height: 1;
+  color: rgba(246, 241, 231, 0.62);
+  letter-spacing: 0.06em;
+  text-shadow: 0 6px 24px rgba(15, 13, 11, 0.45);
+}
+
+.exhibit__body { position: relative; }
+
+.exhibit__kicker {
+  display: block;
+  margin-bottom: 12px;
+  font-size: 0.72rem;
+  letter-spacing: 0.28em;
+  color: var(--cinnabar);
+}
+
+.exhibit__title {
+  margin-bottom: 16px;
+  font-size: clamp(1.5rem, 2.6vw, 2.2rem);
+  letter-spacing: 0.08em;
+}
+
+.exhibit__text {
+  color: var(--text-soft);
+  font-size: 0.92rem;
+  line-height: 2.05;
+}
+
+/* 工艺步骤 */
+.craft-steps {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 24px;
+  margin: 24px 0;
+  padding: 20px 0;
+  border-top: 1px solid var(--paper-3);
+  border-bottom: 1px solid var(--paper-3);
+}
+
+.craft-steps li {
+  display: flex;
+  gap: 12px;
+  font-size: 0.82rem;
+  color: var(--text-soft);
+  line-height: 1.7;
+}
+
+.craft-steps b {
+  flex-shrink: 0;
+  font-family: var(--font-latin);
+  font-size: 0.78rem;
+  color: var(--gold-deep);
+}
+
+/* 文化故事展开 */
+.story-toggle {
+  border: 1px solid var(--paper-3);
+  background: var(--paper);
+}
+
+.story-toggle summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 16px 20px;
+  font-size: 0.86rem;
+  letter-spacing: 0.12em;
+  color: var(--cinnabar);
+  cursor: pointer;
+  list-style: none;
+}
+
+.story-toggle summary::-webkit-details-marker { display: none; }
+
+.story-toggle summary::after {
+  content: "＋";
+  font-size: 1rem;
+  color: var(--gold-deep);
+  transition: transform 0.35s var(--ease);
+}
+
+.story-toggle[open] summary::after { transform: rotate(45deg); }
+
+.story-toggle[open] summary { border-bottom: 1px solid var(--paper-3); }
+
+.story-toggle__inner {
+  padding: 18px 20px 22px;
+  color: var(--text-soft);
+  font-size: 0.88rem;
+  line-height: 2;
+}
+
+.story-toggle__inner strong { color: var(--text); }
+
+/* ---------- 历史脉络 ---------- */
+.heritage-history {
+  position: relative;
+  padding: clamp(60px, 8vw, 108px) 0;
+  overflow: hidden;
+  background: var(--ink);
+  color: var(--on-dark);
+}
+
+.heritage-history__head {
+  max-width: var(--container);
+  margin: 0 auto clamp(34px, 5vw, 60px);
+  padding: 0 var(--gutter);
+}
+
+.history-track {
+  position: relative;
+  display: flex;
+  gap: clamp(18px, 3vw, 44px);
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 30px var(--gutter) 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+
+.history-track::-webkit-scrollbar { display: none; }
+
+.history-track::before {
+  content: "";
+  position: absolute;
+  top: 36px;
+  left: var(--gutter);
+  right: var(--gutter);
+  height: 1px;
+  background: linear-gradient(90deg, rgba(194, 160, 94, 0.1), var(--gold-line), rgba(194, 160, 94, 0.1));
+}
+
+.history-node {
+  position: relative;
+  flex: 1 0 clamp(180px, 16vw, 230px);
+  padding-top: 26px;
+}
+
+.history-node::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 9px;
+  height: 9px;
+  background: var(--gold);
+  transform: rotate(45deg);
+}
+
+.history-node__era {
+  display: block;
+  margin-bottom: 8px;
+  font-family: var(--font-serif);
+  font-size: 1.05rem;
+  letter-spacing: 0.1em;
+  color: var(--gold-bright);
+}
+
+.history-node__text {
+  color: var(--on-dark-soft);
+  font-size: 0.82rem;
+  line-height: 1.9;
+}
+
+/* ---------- 非遗影像廊 ---------- */
+.heritage-gallery {
+  padding: clamp(56px, 7vw, 100px) 0;
+  background: var(--paper);
+}
+
+.heritage-gallery__grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: clamp(10px, 1.4vw, 18px);
+}
+
+.heritage-shot {
+  position: relative;
+  padding: 0;
+  overflow: hidden;
+  background: var(--ink-2);
+  cursor: zoom-in;
+}
+
+.heritage-shot img {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+  transition: transform 1.1s var(--ease), filter 0.5s var(--ease);
+  filter: saturate(0.86);
+}
+
+.heritage-shot:nth-child(even) img { aspect-ratio: 3 / 4; }
+
+.heritage-shot:hover img { transform: scale(1.06); filter: saturate(1.05); }
+
+.heritage-shot span {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  padding: 16px 18px;
+  background: linear-gradient(180deg, transparent, rgba(10, 8, 7, 0.84));
+  color: var(--on-dark);
+  font-size: 0.82rem;
+  letter-spacing: 0.14em;
+  text-align: left;
+}
+
+/* ---------- 声影 ---------- */
+.heritage-media {
+  position: relative;
+  padding: clamp(56px, 7vw, 100px) 0;
+  background: var(--ink-2);
+  color: var(--on-dark);
+}
+
+.heritage-media__grid {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: clamp(28px, 4vw, 60px);
+  align-items: center;
+}
+
+.heritage-media__panel {
+  padding: clamp(24px, 3vw, 40px);
+  border: 1px solid rgba(194, 160, 94, 0.24);
+  background: rgba(15, 13, 11, 0.5);
+}
+
+.heritage-media__panel .section-title { font-size: clamp(1.5rem, 2.4vw, 2rem); }
+
+.heritage-audio {
+  width: 100%;
+  margin: 22px 0 12px;
+  filter: sepia(0.35) saturate(0.8);
+}
+
+.heritage-media__note {
+  color: var(--on-dark-mute);
+  font-size: 0.76rem;
+  line-height: 1.8;
+}
+
+.heritage-video {
+  position: relative;
+  border: 1px solid rgba(194, 160, 94, 0.24);
+  background: #000;
+}
+
+.heritage-video video {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  background: #000;
+}
+
+.heritage-video__caption {
+  margin: 0;
+  padding: 12px 16px;
+  color: var(--on-dark-mute);
+  font-size: 0.72rem;
+  background: rgba(15, 13, 11, 0.8);
+}
+
+/* ---------- 知识条列 ---------- */
+.heritage-knowledge {
+  padding: clamp(56px, 7vw, 100px) 0;
+  background: var(--paper-2);
+}
+
+.knowledge-list {
+  border-top: 1px solid var(--paper-3);
+}
+
+.knowledge-row {
+  display: grid;
+  grid-template-columns: 90px 0.9fr 1.6fr;
+  gap: clamp(16px, 3vw, 48px);
+  align-items: baseline;
+  padding: clamp(22px, 3vw, 34px) 0;
+  border-bottom: 1px solid var(--paper-3);
+  transition: background 0.4s var(--ease), padding-left 0.4s var(--ease);
+}
+
+.knowledge-row:hover {
+  padding-left: 16px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.knowledge-row__index {
+  font-family: var(--font-latin);
+  font-size: 1.5rem;
+  color: var(--gold-deep);
+}
+
+.knowledge-row h3 {
+  font-size: clamp(1.05rem, 1.6vw, 1.3rem);
+  letter-spacing: 0.06em;
+}
+
+.knowledge-row p {
+  color: var(--text-soft);
+  font-size: 0.88rem;
+  line-height: 1.95;
+}
+
+/* ---------- 展厅信息条 ---------- */
+.museum-strip {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  max-width: var(--container);
+  margin: 0 auto;
+  padding: 26px var(--gutter);
+}
+
+.museum-strip__cell {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.museum-strip__cell span {
+  font-family: var(--font-latin);
+  font-size: 0.66rem;
+  letter-spacing: 0.3em;
+  color: var(--text-mute);
+}
+
+.museum-strip__cell strong {
+  font-family: var(--font-serif);
+  font-size: 0.98rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+}
+
+/* ---------- 响应式 ---------- */
+@media (max-width: 1100px) {
+  .culture-intro__grid { grid-template-columns: 1fr; }
+  .culture-intro__label { display: none; }
+  .culture-intro__facts { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; }
+  .culture-intro__copy { column-count: 1; }
+  .exhibit { grid-template-columns: 1fr; gap: 28px; }
+  .exhibit--reverse .exhibit__figure { order: 0; }
+  .exhibit--reverse .exhibit__body { order: 1; }
+  .heritage-gallery__grid { grid-template-columns: 1fr 1fr; }
+  .heritage-media__grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 860px) {
+  .culture-hero { min-height: 460px; }
+  .culture-hero__meta { gap: 10px 24px; font-size: 0.66rem; }
+  .craft-steps { grid-template-columns: 1fr; }
+  .knowledge-row { grid-template-columns: 56px 1fr; }
+  .knowledge-row p { grid-column: 2; }
+  .history-track { padding-bottom: 12px; }
+  .museum-strip { justify-content: flex-start; gap: 18px 32px; }
+}
+
+@media (max-width: 600px) {
+  .culture-hero__title { letter-spacing: 0.06em; }
+  .heritage-gallery__grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+  .heritage-shot span { padding: 10px; font-size: 0.72rem; }
+  .culture-intro__aside { padding: 20px; }
+}
